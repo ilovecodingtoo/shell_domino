@@ -1,0 +1,216 @@
+\doxysection{Riferimenti per il file main.\+h}
+\hypertarget{main_8h}{}\label{main_8h}\index{main.h@{main.h}}
+
+
+Una libreria contenente gli headers delle funzioni implementate nel gioco del Domino.  
+
+
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include $<$stdbool.\+h$>$}\newline
+\doxysubsubsection*{Funzioni}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{main_8h_ae99afd0930b0865a5febb2eaf4bdc098}{create\+\_\+set}} (int \texorpdfstring{$\ast$}{*}set, const int size, const int mode)
+\item 
+void \mbox{\hyperlink{main_8h_a6fd0bb63abfe59179fe6275c4fa89dec}{random\+\_\+tiles}} (int \texorpdfstring{$\ast$}{*}set, const int size)
+\item 
+void \mbox{\hyperlink{main_8h_a4d547cf150ef451c41e84082686f027a}{interactive\+\_\+mode}} (int \texorpdfstring{$\ast$}{*}set, int \texorpdfstring{$\ast$}{*}size)
+\item 
+void \mbox{\hyperlink{main_8h_a6cc18009eea6bbf7d05369a465eb177a}{ai\+\_\+mode}} (int \texorpdfstring{$\ast$}{*}set, int \texorpdfstring{$\ast$}{*}size)
+\item 
+void \mbox{\hyperlink{main_8h_a4a9b85814c96fc5bd36eb61a5de750c6}{bidimensional\+\_\+mode}} (int \texorpdfstring{$\ast$}{*}set, int \texorpdfstring{$\ast$}{*}size)
+\item 
+bool \mbox{\hyperlink{main_8h_a84ffe8267b91c4a0f6734493a11cd284}{is\+\_\+in}} (int \texorpdfstring{$\ast$}{*}set, const int size, const int n1, const int n2)
+\item 
+void \mbox{\hyperlink{main_8h_ad9e7358cf3931caca61a6edf7498fef1}{discard}} (int \texorpdfstring{$\ast$}{*}set, int \texorpdfstring{$\ast$}{*}size, const int n1, const int n2)
+\item 
+void \mbox{\hyperlink{main_8h_a654e27f424415a0a030f220561caae58}{push\+\_\+front}} (int \texorpdfstring{$\ast$}{*}set, int \texorpdfstring{$\ast$}{*}size, const int n1, const int n2)
+\item 
+void \mbox{\hyperlink{main_8h_a4005dd3895a2e75481290bfaa300f4bd}{push\+\_\+back}} (int \texorpdfstring{$\ast$}{*}set, int \texorpdfstring{$\ast$}{*}size, const int n1, const int n2)
+\item 
+void \mbox{\hyperlink{main_8h_ae009da7b42a03f2990b7bdae05236f65}{print\+\_\+set}} (int \texorpdfstring{$\ast$}{*}set, const int size)
+\item 
+void \mbox{\hyperlink{main_8h_aea03f970afc9aaaf666ead5c9139ac1f}{print\+\_\+2d\+\_\+set}} (int \texorpdfstring{$\ast$}{*}set, const int size, int \texorpdfstring{$\ast$}{*}vertical\+\_\+pos, const int total\+\_\+rows)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrizione dettagliata}
+Una libreria contenente gli headers delle funzioni implementate nel gioco del Domino. 
+
+\begin{DoxyAuthor}{Autore}
+Lago Davide 
+\end{DoxyAuthor}
+\begin{DoxyDate}{Data}
+24/06/2024 
+\end{DoxyDate}
+
+
+\doxysubsection{Documentazione delle funzioni}
+\Hypertarget{main_8h_a6cc18009eea6bbf7d05369a465eb177a}\label{main_8h_a6cc18009eea6bbf7d05369a465eb177a} 
+\index{main.h@{main.h}!ai\_mode@{ai\_mode}}
+\index{ai\_mode@{ai\_mode}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{ai\_mode()}{ai\_mode()}}
+{\footnotesize\ttfamily void ai\+\_\+mode (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{int \texorpdfstring{$\ast$}{*}}]{size }\end{DoxyParamCaption})}
+
+Modalità AI. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a4a9b85814c96fc5bd36eb61a5de750c6}\label{main_8h_a4a9b85814c96fc5bd36eb61a5de750c6} 
+\index{main.h@{main.h}!bidimensional\_mode@{bidimensional\_mode}}
+\index{bidimensional\_mode@{bidimensional\_mode}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{bidimensional\_mode()}{bidimensional\_mode()}}
+{\footnotesize\ttfamily void bidimensional\+\_\+mode (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{int \texorpdfstring{$\ast$}{*}}]{size }\end{DoxyParamCaption})}
+
+Modalità 2D. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_ae99afd0930b0865a5febb2eaf4bdc098}\label{main_8h_ae99afd0930b0865a5febb2eaf4bdc098} 
+\index{main.h@{main.h}!create\_set@{create\_set}}
+\index{create\_set@{create\_set}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{create\_set()}{create\_set()}}
+{\footnotesize\ttfamily void create\+\_\+set (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{const int}]{size,  }\item[{const int}]{mode }\end{DoxyParamCaption})}
+
+Accompagna il giocatore nella creazione di un set personalizzato. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+{\em mode} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_ad9e7358cf3931caca61a6edf7498fef1}\label{main_8h_ad9e7358cf3931caca61a6edf7498fef1} 
+\index{main.h@{main.h}!discard@{discard}}
+\index{discard@{discard}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{discard()}{discard()}}
+{\footnotesize\ttfamily void discard (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{int \texorpdfstring{$\ast$}{*}}]{size,  }\item[{const int}]{n1,  }\item[{const int}]{n2 }\end{DoxyParamCaption})}
+
+Rimuove la tessera rappresentata dai due numeri intercambiabili n1 e n2 dal set. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+{\em n1} & \\
+\hline
+{\em n2} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a4d547cf150ef451c41e84082686f027a}\label{main_8h_a4d547cf150ef451c41e84082686f027a} 
+\index{main.h@{main.h}!interactive\_mode@{interactive\_mode}}
+\index{interactive\_mode@{interactive\_mode}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{interactive\_mode()}{interactive\_mode()}}
+{\footnotesize\ttfamily void interactive\+\_\+mode (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{int \texorpdfstring{$\ast$}{*}}]{size }\end{DoxyParamCaption})}
+
+Modalità Interattiva. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a84ffe8267b91c4a0f6734493a11cd284}\label{main_8h_a84ffe8267b91c4a0f6734493a11cd284} 
+\index{main.h@{main.h}!is\_in@{is\_in}}
+\index{is\_in@{is\_in}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{is\_in()}{is\_in()}}
+{\footnotesize\ttfamily bool is\+\_\+in (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{const int}]{size,  }\item[{const int}]{n1,  }\item[{const int}]{n2 }\end{DoxyParamCaption})}
+
+Controlla se la tessera rappresentata dai due numeri intercambiabili n1 e n2 è presente nel set. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+{\em n1} & \\
+\hline
+{\em n2} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+true se la tessera è presente, false altrimenti. 
+\end{DoxyReturn}
+\Hypertarget{main_8h_aea03f970afc9aaaf666ead5c9139ac1f}\label{main_8h_aea03f970afc9aaaf666ead5c9139ac1f} 
+\index{main.h@{main.h}!print\_2d\_set@{print\_2d\_set}}
+\index{print\_2d\_set@{print\_2d\_set}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{print\_2d\_set()}{print\_2d\_set()}}
+{\footnotesize\ttfamily void print\+\_\+2d\+\_\+set (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{const int}]{size,  }\item[{int \texorpdfstring{$\ast$}{*}}]{vertical\+\_\+pos,  }\item[{const int}]{total\+\_\+rows }\end{DoxyParamCaption})}
+
+Stampa il set 2d. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+{\em vertical\+\_\+pos} & \\
+\hline
+{\em total\+\_\+rows} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_ae009da7b42a03f2990b7bdae05236f65}\label{main_8h_ae009da7b42a03f2990b7bdae05236f65} 
+\index{main.h@{main.h}!print\_set@{print\_set}}
+\index{print\_set@{print\_set}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{print\_set()}{print\_set()}}
+{\footnotesize\ttfamily void print\+\_\+set (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{const int}]{size }\end{DoxyParamCaption})}
+
+Stampa il set. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a4005dd3895a2e75481290bfaa300f4bd}\label{main_8h_a4005dd3895a2e75481290bfaa300f4bd} 
+\index{main.h@{main.h}!push\_back@{push\_back}}
+\index{push\_back@{push\_back}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{push\_back()}{push\_back()}}
+{\footnotesize\ttfamily void push\+\_\+back (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{int \texorpdfstring{$\ast$}{*}}]{size,  }\item[{const int}]{n1,  }\item[{const int}]{n2 }\end{DoxyParamCaption})}
+
+Posiziona la tessera rappresentata dai due numeri intercambiabili n1 e n2 a destra del set. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+{\em n1} & \\
+\hline
+{\em n2} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a654e27f424415a0a030f220561caae58}\label{main_8h_a654e27f424415a0a030f220561caae58} 
+\index{main.h@{main.h}!push\_front@{push\_front}}
+\index{push\_front@{push\_front}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{push\_front()}{push\_front()}}
+{\footnotesize\ttfamily void push\+\_\+front (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{int \texorpdfstring{$\ast$}{*}}]{size,  }\item[{const int}]{n1,  }\item[{const int}]{n2 }\end{DoxyParamCaption})}
+
+Posiziona la tessera rappresentata dai due numeri intercambiabili n1 e n2 a sinistra del set. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+{\em n1} & \\
+\hline
+{\em n2} & \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8h_a6fd0bb63abfe59179fe6275c4fa89dec}\label{main_8h_a6fd0bb63abfe59179fe6275c4fa89dec} 
+\index{main.h@{main.h}!random\_tiles@{random\_tiles}}
+\index{random\_tiles@{random\_tiles}!main.h@{main.h}}
+\doxysubsubsection{\texorpdfstring{random\_tiles()}{random\_tiles()}}
+{\footnotesize\ttfamily void random\+\_\+tiles (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{set,  }\item[{const int}]{size }\end{DoxyParamCaption})}
+
+Crea un set iniziale con numeri casuali. 
+\begin{DoxyParams}{Parametri}
+{\em set} & \\
+\hline
+{\em size} & \\
+\hline
+\end{DoxyParams}

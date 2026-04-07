@@ -1,0 +1,113 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="it">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.10.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Doxyfile: main Domino program</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Doxyfile
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generato da Doxygen 1.10.0 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Cerca');
+  $(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Caricamento in corso...</div>
+<div class="SRStatus" id="Searching">Ricerca in corso...</div>
+<div class="SRStatus" id="NoMatches">Nessun risultato</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">main Domino program </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1><a class="anchor" id="intro_sec"></a>
+Introduzione</h1>
+<p>Il programma consiste in una simulazione a computer del tradizionale gioco del domino.</p>
+<p>Oltre alle classiche 21 tessere con tutte le combinazioni dei numeri da 1 a 6, sono previste anche 3 tessere speciali:</p>
+<ul>
+<li>[0|0] può essere accostata ad ogni tessera sul piano di gioco</li>
+<li>[11|11] copia il numero adiacente dopo aver aumentato di 1 tutti numeri delle tessere sul piano di gioco</li>
+<li>[12|21] copia in modo simmetrico la tessera adiacente</li>
+</ul>
+<p>Il giocatore ha la possibilità di scegliere le tessere con cui giocare, o di riceverne generate casualmente dall'apposito algoritmo. Inoltre, si può scegliere di giocare in 3 diverse modalità:</p>
+<h2><a class="anchor" id="interactive_mode"></a>
+Modalità Interattiva</h2>
+<p>Il giocatore può scegliere le tessere da piazzare su un piano di gioco orizzontale, dapprima scegliendo la tessera iniziale, dopodichè completando il set finale attraverso le seguenti mosse:</p>
+<ul>
+<li>L posiziona la tessera selezionata a sinistra del set aggiornato</li>
+<li>R posiziona la tessera selezionata a destra del set aggiornato</li>
+<li>D rimuove la tessera selezionata dal set di partenza</li>
+</ul>
+<p>Le mosse scelte hanno il formato MOVE[n1|n2] e, prima di essere attuate, ne viene controllata la legittimità. Una volta che il set di partenza è vuoto, viene restituito il punteggio totale.</p>
+<h2><a class="anchor" id="ai_mode"></a>
+Modalità AI</h2>
+<p>Dato un set di partenza, l'apposito algoritmo lo risolve autonomamente e ne restituisce il punteggio totale.</p>
+<h2><a class="anchor" id="bidimensional_mode"></a>
+Modalità 2D</h2>
+<p>Differisce dalla modalità interattiva solo per una mossa aggiuntiva:</p>
+<ul>
+<li>V posiziona la tessera selezionata in verticale, spostando il campo d'azione alla riga sotto. </li>
+</ul>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"/>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generato da&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.10.0
+</small></address>
+</body>
+</html>

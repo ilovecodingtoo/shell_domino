@@ -1,0 +1,32 @@
+\chapter{main Domino program}
+\hypertarget{index}{}\label{index}\index{main Domino program@{main Domino program}}
+\hypertarget{index_intro_sec}{}\doxysection{\texorpdfstring{Introduzione}{Introduzione}}\label{index_intro_sec}
+Il programma consiste in una simulazione a computer del tradizionale gioco del domino.
+
+Oltre alle classiche 21 tessere con tutte le combinazioni dei numeri da 1 a 6, sono previste anche 3 tessere speciali\+:
+
+
+\begin{DoxyItemize}
+\item \mbox{[}0\texorpdfstring{$\vert$}{|}0\mbox{]} può essere accostata ad ogni tessera sul piano di gioco
+\item \mbox{[}11\texorpdfstring{$\vert$}{|}11\mbox{]} copia il numero adiacente dopo aver aumentato di 1 tutti numeri delle tessere sul piano di gioco
+\item \mbox{[}12\texorpdfstring{$\vert$}{|}21\mbox{]} copia in modo simmetrico la tessera adiacente
+\end{DoxyItemize}
+
+Il giocatore ha la possibilità di scegliere le tessere con cui giocare, o di riceverne generate casualmente dall\textquotesingle{}apposito algoritmo. Inoltre, si può scegliere di giocare in 3 diverse modalità\+:\hypertarget{index_interactive_mode}{}\doxysubsection{\texorpdfstring{Modalità Interattiva}{Modalità Interattiva}}\label{index_interactive_mode}
+Il giocatore può scegliere le tessere da piazzare su un piano di gioco orizzontale, dapprima scegliendo la tessera iniziale, dopodichè completando il set finale attraverso le seguenti mosse\+:
+
+
+\begin{DoxyItemize}
+\item L posiziona la tessera selezionata a sinistra del set aggiornato
+\item R posiziona la tessera selezionata a destra del set aggiornato
+\item D rimuove la tessera selezionata dal set di partenza
+\end{DoxyItemize}
+
+Le mosse scelte hanno il formato MOVE\mbox{[}n1\texorpdfstring{$\vert$}{|}n2\mbox{]} e, prima di essere attuate, ne viene controllata la legittimità. Una volta che il set di partenza è vuoto, viene restituito il punteggio totale.\hypertarget{index_ai_mode}{}\doxysubsection{\texorpdfstring{Modalità AI}{Modalità AI}}\label{index_ai_mode}
+Dato un set di partenza, l\textquotesingle{}apposito algoritmo lo risolve autonomamente e ne restituisce il punteggio totale.\hypertarget{index_bidimensional_mode}{}\doxysubsection{\texorpdfstring{Modalità 2D}{Modalità 2D}}\label{index_bidimensional_mode}
+Differisce dalla modalità interattiva solo per una mossa aggiuntiva\+:
+
+
+\begin{DoxyItemize}
+\item V posiziona la tessera selezionata in verticale, spostando il campo d\textquotesingle{}azione alla riga sotto. 
+\end{DoxyItemize}
